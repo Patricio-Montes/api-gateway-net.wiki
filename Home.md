@@ -2,7 +2,7 @@
 
 Welcome to the documentation of the **API Gateway** proof of concept built with ASP.NET Core and [Ocelot](https://github.com/ThreeMammals/Ocelot).
 
-This POC was developed as a working demo for **Grupo Prominente** (client: **Apex**). It demonstrates how a single **API Gateway** can act as the central entry point of a platform, handle authentication, and route traffic to internal microservices running on a private network.
+This POC was developed and run on **Google App Engine (Flexible)** while working as a **Software Architect at [Grupo Prominente](https://grupoprominente.com/) (UNX Digital)** for the client **[Apex America](https://apexamerica.com/)**. It demonstrates how a single **API Gateway** can act as the central entry point of a platform, handle authentication, and route traffic to internal microservices running on a private network.
 
 ---
 
@@ -128,4 +128,4 @@ The original source targeted **.NET Core 3.1** (Ocelot 16 / JwtBearer 3.1), whic
 
 ---
 
-_Proof of concept developed for Grupo Prominente (client: Apex). All rights belong to the client._
+**Attribution:** the idea and business context of this project belong to the client engagement — they are not the author's. It was produced while working as a Software Architect at **Grupo Prominente (UNX Digital)** for **Apex America** and is published under the [MIT License](https://github.com/Patricio-Montes/api-gateway-net/blob/main/LICENSE) for demonstration and educational purposes only.
